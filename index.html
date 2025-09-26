@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>エレベーターシミュレーター</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>🏢 エレベーターシミュレーター</h1>
+    <div class="elevators-container" id="elevators-container">
+        <!-- Elevators will be generated here by JavaScript -->
+    </div>
+    
+    <!-- Test Controls -->
+    <div class="test-controls">
+        <h3>テストシナリオ</h3>
+        <button onclick="runTestScenario1()" class="test-btn">テスト1: 1階→6,4押下</button>
+        <button onclick="runTestScenario2()" class="test-btn">テスト2: 2階→6,1押下</button>
+        <button onclick="runTestScenario3()" class="test-btn">テスト3: 2階→5,1,6押下</button>
+        <button onclick="resetAllElevators()" class="reset-btn">全リセット</button>
+    </div>
+
+    <script src="elevator.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

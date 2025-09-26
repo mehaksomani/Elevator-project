@@ -1,0 +1,32 @@
+{
+  "name": "elevator-simulator",
+  "version": "1.0.0",
+  "description": "エレベーターシミュレーター - IIT研修課題2025",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o",
+    "test": "echo 'Open index.html in browser and use test functions'",
+    "build": "echo 'No build process needed - static files'"
+  },
+  "keywords": [
+    "elevator",
+    "simulator",
+    "javascript",
+    "html5",
+    "css3"
+  ],
+  "author": "IIT Training Program",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/elevator-simulator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/elevator-simulator/issues"
+  },
+  "homepage": "https://github.com/your-username/elevator-simulator#readme"
+}
